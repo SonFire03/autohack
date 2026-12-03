@@ -1,17 +1,21 @@
 # AUTOHACK LAB COMMANDER
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![Platform](https://img.shields.io/badge/Platform-Linux-informational)
-![Status](https://img.shields.io/badge/Status-Active-success)
-![License](https://img.shields.io/badge/License-MIT-green)
-![Tests](https://github.com/SonFire03/autohack/actions/workflows/tests.yml/badge.svg)
-![Lint](https://img.shields.io/badge/Lint-Ruff-46a2f1)
+<p align="center">
+  <img src="docs/assets/autohack-banner.svg" width="1000" alt="AutoHack Lab Commander, catalogue de laboratoire de sécurité">
+</p>
 
-AUTOHACK LAB COMMANDER is a Security Lab Command Organizer. It helps you organize, search, document, and review security lab commands from one place. It is built for students, CTF players, homelab users, and security practitioners who want a structured command catalog instead of scattered notes.
+<p align="center">
+  <strong>Security Lab Command Organizer</strong><br>
+  A terminal catalog for organizing lab notes and reviewing the purpose, prerequisites, and risk of saved commands.
+</p>
 
-The project provides both an interactive Rich-powered terminal UI and a non-interactive CLI. The catalog currently contains 1,413 commands across 16 categories, including system checks, local network diagnostics, Tor/Privoxy, Scrapy, Elasticsearch, reconnaissance, web testing, password auditing, post-exploitation lab workflows, cloud/Kubernetes, forensics, binary analysis, and XSS payloads.
+<p align="center">
+  Python 3.10+ · Linux · <a href="LICENSE">MIT license</a><br>
+  <a href="CONTRIBUTING.md">Contribute</a> · <a href="CODE_OF_CONDUCT.md">Code of conduct</a> · <a href="SECURITY.md">Report a security issue privately</a>
+</p>
 
-> Important: this project is intended for legal labs, owned systems, CTFs, training environments, and authorized security assessments only. Many catalog entries can be intrusive or dangerous outside a controlled environment.
+> [!IMPORTANT]
+> Use only on systems you own or have explicit permission to assess. Review the documented purpose, scope, and risk before running anything. Do not share real logs, credentials, or target identifiers in issues or pull requests.
 
 ## Why I Built This
 

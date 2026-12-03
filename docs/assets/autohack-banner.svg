@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="titre info">
+<title id="titre">AutoHack Lab Commander</title>
+<desc id="info">Bannière d’un catalogue de laboratoire : grille, panneau de notes et icône de validation.</desc>
+<defs><linearGradient id="fond"><stop stop-color="#0B1726"/><stop offset="1" stop-color="#152737"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#62EAD0" stroke-opacity=".15"/></pattern><clipPath id="frame"><rect width="1000" height="250" rx="26"/></clipPath></defs>
+<g clip-path="url(#frame)" font-family="system-ui,sans-serif">
+<rect width="1000" height="250" fill="url(#fond)"/><rect x="650" width="350" height="250" fill="url(#grid)"/><path d="M0 0H1000V4H0Z" fill="#6DE4CE"/>
+<text x="54" y="58" fill="#6DE4CE" font-size="15" font-weight="700" letter-spacing="3">SECURITY LAB / COMMAND CATALOG</text>
+<text x="50" y="137" fill="#F4F7FF" font-size="61" font-weight="800">AutoHack Lab Commander</text>
+<text x="55" y="181" fill="#AEBFD2" font-size="23">Organize lab notes. Review context and risk.</text>
+<g fill="#132336" stroke="#6DE4CE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="845" y="56" width="111" height="136" rx="16"/><path d="M846 86h109m-88 25h63m-63 17h42m-42 19h27" fill="none"/><circle cx="875" cy="72" r="2" fill="#6DE4CE"/><circle cx="865" cy="72" r="2" fill="#6DE4CE"/><circle cx="932" cy="162" r="19"/><path d="M925 162l5 5 10-12" fill="none"/></g>
+</g><rect x="1" y="1" width="998" height="248" rx="25" fill="none" stroke="#7BB5C6" stroke-opacity=".4"/>
+</svg>
